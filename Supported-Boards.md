@@ -1,5 +1,3 @@
-# Supported Boards
-
 I have tested this library with the following boards:
 
 - [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo)
