@@ -1,5 +1,3 @@
-# Testing Details
-
 I have used this library to make an Arduino appear as the following:
 
 - 1 joystick / gamepad
