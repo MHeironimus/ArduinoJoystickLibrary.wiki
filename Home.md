@@ -4,6 +4,6 @@ If you have questions or need help, please check the [README](https://github.com
 
 - [FAQ](FAQ)
 - [Supported Boards](Boards)
-- (Testing Details)
+- [[Testing Details|Testing Details]]
 
 
