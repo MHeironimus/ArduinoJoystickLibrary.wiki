@@ -5,7 +5,7 @@ I have tested this library with the following boards:
 
 Others have tested this library with the following boards:
 
-- [Arduino Due](https://www.arduino.cc/en/Main/ArduinoBoardDue) by [@Palakis](https://github.com/Palakis)
+- [Arduino Due](https://www.arduino.cc/en/Main/ArduinoBoardDue) by [@Palakis](https://github.com/Palakis) [must use **Arduino SAM Boards (32-bits ARM Cortext-M3)** version 1.6.7 or above]
 - [SparkFun Pro Micro](https://www.sparkfun.com/products/12640)
 - [RobotDyn Micro ATmega32U4-MU](http://robotdyn.com/catalog/boards/micro_atmega32u4_mu/) by [@Sylverzerom](https://github.com/Sylverzerom)
 
