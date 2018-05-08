@@ -1,1 +1,1 @@
-for Arduino Due: usbhid.quirks=0x2341:0x003e:0x040
+
