@@ -1,1 +1,0 @@
-Hello, I am making a flight simulator pedal that uses 3 axes (right brake, left brake and rudder), it works very well, what I intend is that the buttons and axes that I do not use do not appear, disable them with the corresponding constants but they keep showing up in the windows test, is there any other way to do it. Thank you.
