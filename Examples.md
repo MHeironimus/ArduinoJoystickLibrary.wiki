@@ -2,6 +2,7 @@ Some examples of projects people have done using the library:
 
 - [Super Smooth Joystick and Throttle](https://rudysmodelrailway.wordpress.com/2018/07/09/a-super-smooth-joystick-and-throttle-part-3-wiring-and-software-with-download/) by [Rudy](https://rudysmodelrailway.wordpress.com/about/) - Build your own ‘super smooth’ joystick and throttle that can be used with flight simulators or racing games.
 - [R/C Car Racing VRC Dongle](https://www.micropanoply.com/arduino/arduino-joystick) by [Gary Crowell](https://www.micropanoply.com/home)
+- [Wireless RC Simulator Dongle](http://www.multirotorguide.com/guide/arduino-as-wireless-rc-simulator-dongle-usb-rc-sim-adapter/) by Montis - How to build a wireless simulator dongle.
 - [Hall Effect Joystick](https://imgur.com/a/04tiO) - Example joystick using a Hall effect sensors.
 - [Classic Game Console Joystick to USB Adapter](https://mheironimus.blogspot.com/2015/12/ultimate-classic-game-console-joystick.html) by Matthew Heironimus - An adapter to allow old Atari 2600, ColecoVision, or Coleco ADAM game controllers to appear as generic USB game controllers.
 - [Create a Joystick Using the Arduino Joystick Library 2.0](https://www.instructables.com/id/Create-a-Joystick-Using-the-Arduino-Joystick-Libra/) by Matthew Heironimus - A simple example demonstrating how to create a USB gamepad using the library.
