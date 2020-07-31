@@ -16,4 +16,5 @@ Some examples of projects people have done using the library:
 # Game Controllers / Gamepads / Joysticks
 
 - [USB Gamepad Controller](https://www.tinkerboy.xyz/how-to-program-the-pro-micro-atmega32u4-as-a-usb-gamepad-controller-with-arduino/) - How to program the Pro Micro (atmega32u4) as a USB Gamepad controller.
+- [DIY Joystick](http://spinalcode.co.uk/2018/03/23/diy-joystick/) by [Neil Balmer](https://twitter.com/spinal_cord) - Make your own C64 zipstick/competition pro style joystick.
 - [Create a Joystick Using the Arduino Joystick Library 2.0](https://www.instructables.com/id/Create-a-Joystick-Using-the-Arduino-Joystick-Libra/) by Matthew Heironimus - A simple example demonstrating how to create a USB gamepad using the library.
