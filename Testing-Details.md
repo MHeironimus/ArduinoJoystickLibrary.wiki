@@ -14,7 +14,7 @@ I have tested with 0, 1, and 2 hat switches.
 I have tested this library using the following Arduino IDE Versions:
 
 - 1.6.6 through 1.6.13
-- 1.8.0 through 1.8.5
+- 1.8.0 through 1.8.13
 
 (as of 2017-12-25)
 
