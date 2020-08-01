@@ -6,7 +6,7 @@ I have used this library to make an Arduino appear as the following:
 - 4 joysticks / gamepads
 
 I have tested with 1 - 32 buttons using the standard Microsoft Windows Game Controller Test dialog. 
-I have also tested this with 1 - 64 buttons. 
+I have also tested this with 1 - 128 buttons. 
 To test a joystick with over 32 buttons, a third-party testing tool will need to be used (e.g. http://www.planetpointy.co.uk/joystick-test-application/).
 
 I have tested with 0, 1, and 2 hat switches.
