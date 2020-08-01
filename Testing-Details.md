@@ -16,6 +16,6 @@ I have tested this library using the following Arduino IDE Versions:
 - 1.6.6 through 1.6.13
 - 1.8.0 through 1.8.13
 
-(as of 2017-12-25)
+(as of 2020-08-01)
 
 Back to [Wiki](Home) | Back to [README](https://github.com/MHeironimus/ArduinoJoystickLibrary)
