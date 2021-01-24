@@ -1,5 +1,9 @@
 Some examples of projects people have done using the library:
 
+# Video Tutorials
+
+- [Arduino Joystick 2.0 Library - Beginners Guide](https://www.youtube.com/watch?v=hoCOq9Ngp44) - A great tutorial by [DCFreelanceAudio](https://www.youtube.com/channel/UC4yS-W9QccovDhx55_Mx8Eg) that includes a demonstration on how to rename the Arduino board.
+
 # Simulators
 
 - [Super Smooth Joystick and Throttle](https://rudysmodelrailway.wordpress.com/2018/07/09/a-super-smooth-joystick-and-throttle-part-3-wiring-and-software-with-download/) by [Rudy](https://rudysmodelrailway.wordpress.com/about/) - Build your own ‘super smooth’ joystick and throttle that can be used with flight simulators or racing games.
