@@ -15,9 +15,9 @@ I have tested this library using the following Arduino IDE Versions:
 
 - 1.6.6 through 1.6.13
 - 1.8.0 through 1.8.19
-- 2.0.0
+- 2.0.0 through 2.3.2
 
-(as of 2022-09-20)
+(as of 2024-03-16)
 
 ## Testing Websites
 
